@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Credibility Shock Playbook — read the day the market stops believing the numbers</title>
+<meta name="description" content="Free 1-page playbook for credibility-shock days: the price-news vs credibility-news test, the trust-spillover rule, the weekly-streak rule, the cross-asset scramble rule, and the 3-line plan. Built from the November 20, 2026 session." />
+<style>
+  @page { size: letter; margin: 0.2in; }
+  :root{ --ink:#111820; --muted:#5b6b7d; --line:#d8e0e8; --accent:#8a6a10; --accentbg:#fdf6e3; --red:#9b2c2c; --redbg:#fdf0ef; --green:#1f6b46; --greenbg:#eef7f1; }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:8px 10px; color:var(--ink); background:#fff;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    font-size:7.7px; line-height:1.06; -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .page{ max-width:760px; margin:0 auto }
+  h1{ font-size:13.5px; margin:0 0 1px; letter-spacing:-.02em }
+  .kicker{ font-size:8.8px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:800 }
+  .lede{ color:var(--muted); margin:2px 0 3px; font-size:8.1px }
+  h2{ font-size:8.3px; text-transform:uppercase; letter-spacing:.08em; color:var(--accent);
+      margin:2.5px 0 1.5px; padding-bottom:1px; border-bottom:1px solid var(--line) }
+  p{ margin:2px 0 }
+  table{ width:100%; border-collapse:collapse; margin-top:2px; font-size:7.6px }
+  th,td{ border:1px solid var(--line); padding:1.4px 3px; text-align:left; vertical-align:top }
+  th{ background:#f4f7fa; font-size:7.7px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted) }
+  td.num{ text-align:right; font-variant-numeric:tabular-nums }
+  .rules{ counter-reset:r; list-style:none; padding-left:0 }
+  .rules li{ counter-increment:r; margin:0.3px 0; padding-left:14px; position:relative }
+  .rules li::before{ content:counter(r); position:absolute; left:0; top:0;
+    width:10.5px; height:10.5px; border-radius:50%; background:var(--accentbg); color:var(--accent);
+    font-weight:800; font-size:7.5px; display:flex; align-items:center; justify-content:center }
+  .plan{ background:var(--accentbg); border:1px solid #ecdcab; border-radius:8px; padding:3px 6px; margin-top:2px; font-size:7.8px }
+  .plan b{ color:var(--accent) }
+  .watch{ background:var(--redbg); border:1px solid #e9c9c5; border-radius:8px; padding:3px 6px; margin-top:2px; font-size:7.8px }
+  .watch b{ color:var(--red) }
+  .cta{ margin-top:3px; border:1px solid var(--line); border-left:3px solid var(--accent);
+        border-radius:6px; padding:3px 7px; font-size:7.8px; background:#fbfcfe }
+  .disclaimer{ margin-top:3px; color:var(--muted); font-size:6.9px; border-top:1px solid var(--line); padding-top:3px; line-height:1.22 }
+  .note{ color:var(--muted); font-size:7.4px; margin-top:2px; line-height:1.12 }
+  .two{ display:grid; grid-template-columns:1fr 1fr; gap:7px }
+  .card{ border:1px solid var(--line); border-radius:8px; padding:4px 7px }
+  .card .k{ font-weight:800; font-size:8px; margin-bottom:1px }
+  .card .d{ color:var(--muted); font-size:7.6px; line-height:1.16 }
+  .ok{ color:var(--green); font-weight:700 }
+  .bad{ color:var(--red); font-weight:700 }
+  @media print{ body{padding:0} }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="kicker">Credibility Shock Playbook · 1 Page · Free</div>
+  <h1>When the Market Stops Believing the Numbers</h1>
+  <div class="lede">A repeatable way to read a session where the bad news is not a bad quarter — it is doubt about the numbers themselves: the price-news vs credibility-news test, the trust-spillover rule, the weekly-streak rule, the cross-asset scramble rule, and the 3-line plan.</div>
+
+  <h2>1) The 5-Line Tape Read (60 seconds, before any screen)</h2>
+  <table>
+    <tr><th style="width:26%">Line</th><th style="width:26%">What it tells you</th><th>How you use it</th></tr>
+    <tr><td><b>Is the news about price or about the numbers?</b></td><td>Whether there is a floor you can chart.</td><td>A weak quarter has a floor (guidance, margin, orders). A <i>credibility</i> shock has no floor in the price history, because the chart itself is now in question.</td></tr>
+    <tr><td><b>Index % change vs the leader's % change</b></td><td>Whether one name broke or a whole complex did.</td><td>Leader −14% with the index −3.7% is <b>not</b> a sympathy move. It is contagion. Contagion spreads to every name that shares the questioned assumption.</td></tr>
+    <tr><td><b>Volume ratio (today vs 20-day average)</b></td><td>Whether sellers were forced.</td><td>SPY on <b>2.88x</b> and NVDA on <b>2.41x</b> average volume = real distribution, not drift.</td></tr>
+    <tr><td><b>Weekly streak, not just today's %</b></td><td>Whether the base rate has changed.</td><td>Seven straight down weeks changes the math. A "dip" inside a de-rating streak is not the same trade as a dip inside an uptrend.</td></tr>
+    <tr><td><b>Count of new 52-week lows</b></td><td>How wide the damage actually is.</td><td><b>9</b> tracked names touched a new 52-week low on Nov 20 (6 closed within 0.5% of it). Damage breadth beats damage size when you are sizing risk.</td></tr>
+  </table>
+  <div class="note">Worked on the Nov 20, 2026 session (public market data, fetched 23:05–23:25 PT): SPY <b>689.81 (−3.64%)</b> on <b>2.88x</b> its 20-day average volume, QQQ <b>608.45 (−5.67%)</b>, IWM <b>256.61 (−2.88%)</b>, VIX <b>35.89 (+26.20%)</b> — the highest close in 12 months. Of <b>44</b> tracked large caps, sectors, commodities, rates and crypto, <b>37 were down and only 7 were up</b>. S&amp;P 500 <b>−3.70%</b>, Nasdaq <b>−5.28%</b> (wiping out all of 2026's gains), Dow <b>−1.93%</b>.</div>
+
+  <h2>2) The Price-News vs Credibility-News Test (2 questions)</h2>
+  <table>
+    <tr><th style="width:31%">Question</th><th style="width:24%">Answer on Nov 20</th><th>What it means</th></tr>
+    <tr><td>Is the headline about a <i>result</i> (revenue, margin, guidance) or about <i>whether the result is real</i>?</td><td><span class="bad">Credibility</span> — Reuters reported the <b>SEC is probing NVDA's accounting practices</b> (two people briefed on the matter)</td><td>A result miss has a floor you can chart. An accounting probe means the <i>chart is the thing being questioned</i>. Price history stops being a reliable reference for that name.</td></tr>
+    <tr><td>Did the whole complex reprice, or only the named company?</td><td><span class="bad">The whole complex</span> — SMH <b>−10.60%</b>, XLK <b>−7.27%</b>, AMD <b>−13.25%</b>, MU <b>−13.89%</b>, AVGO <b>−12.19%</b>, TSM <b>−9.48%</b> vs SPY <b>−3.64%</b></td><td>Semis fell <b>~3x</b> the index. That ratio is the signal: the market is repricing a <i>shared assumption</i> (that AI revenue is being recognized as reported), not one company's outlook.</td></tr>
+  </table>
+  <div class="note">Both answers "yes" is the whole lesson: <b>on a credibility shock, the question is not "is this a good buy" but "which other names depend on the same assumption being true?"</b> The tradeable edge on these days is identifying the dependents — not catching the knife.</div>
+
+  <h2>3) The Trust-Spillover Rule (the leader's problem becomes the complex's problem)</h2>
+  <table>
+    <tr><th style="width:27%">What the tape shows</th><th style="width:27%">What it usually means</th><th>How to use it</th></tr>
+    <tr><td><b>Leader down double digits on a credibility headline</b></td><td>The market is repricing <i>assumptions</i>, not the leader</td><td>When the numbers are questioned, every company whose valuation leans on the same assumption gets the same haircut — even with no news of its own.</td></tr>
+    <tr><td><b>Sector ETF down 2–3x the index</b></td><td>Contagion, not sympathy</td><td>Use the ratio as your risk dial. A sector at 3x index vol is where the next gap lives — in either direction.</td></tr>
+    <tr><td><b>A name with no exposure to the story barely moves</b></td><td>The market did the sorting correctly</td><td>Nov 20: AAPL <b>−1.90%</b> vs AMD <b>−13.25%</b>. Apple was <b>+13.0% above</b> its 200-day while the semis sat <b>−23.8%</b> below theirs. The tape told you exactly which story was broken.</td></tr>
+  </table>
+  <div class="note">Nov 20 driver (multiple same-day sources): Reuters reported the <b>SEC is examining NVDA's accounting practices</b>. NVDA closed <b>$125.53, −14.01%</b>, shedding roughly <b>$485B</b> in one session and about <b>$900B</b> for the week — its <b>7th straight weekly decline</b>, the longest since <b>October 2008</b> and a record one-week loss for any company. Shares fell <b>−22.9%</b> on the week and closed near the session low of <b>$124.50</b>.</div>
+
+  <h2>4) The Weekly-Streak Rule (the base rate has changed)</h2>
+  <div class="two">
+    <div class="card"><div class="k">The rule</div><div class="d">Count the <b>weekly</b> closes, not the daily candles. Five or more down weeks in a name you track changes what "cheap" means: the average reader is now conditioned to buy the dip, so the dip keeps getting sold.</div></div>
+    <div class="card"><div class="k">The Nov 20 evidence</div><div class="d">NVDA: <b>7th straight weekly loss</b>, worst week since <b>Oct 2008</b>, <b>−22.9%</b> on the week, close <b>−38.3%</b> below its 200-day. AMD was the prior session's short-seller story (Nov 19) and is now <b>−13.25%</b> and only <b>−1.3%</b> below its 200-day. Stories stack.</div></div>
+  </div>
+  <div class="note">The discipline: a streak makes the <b>stop</b> wider and the <b>size</b> smaller, not the entry more aggressive. A name 38% under its 200-day on a credibility headline is not a level — it is a distance, and it needs more than one session to build a base.</div>
+
+  <h2>5) The Cross-Asset Scramble Rule (read gold, crypto and bonds, not just stocks)</h2>
+  <table>
+    <tr><th style="width:26%">Cross-asset signal</th><th style="width:26%">Nov 20 reading</th><th>How to use it</th></tr>
+    <tr><td><b>Gold falls hard in an equity crash</b></td><td>Gold <b>−4.62%</b> to <b>$3,515.40</b> — a <b>new 52-week low</b>; silver <b>−6.74%</b>, also a new low</td><td>Normally the safe asset rallies. It fell. That is <b>collateral being sold for cash</b>, not a growth scare. Margin pressure, not conviction.</td></tr>
+    <tr><td><b>Quality bonds bid, high yield does not</b></td><td>LQD <b>+0.59%</b>; 10-year yield <b>4.912%</b> (down); HYG <b>−0.26%</b> at a <b>new 52-week low</b></td><td>Flight to quality is real at the <i>credit</i> end, but high-yield lows say nobody wants risk anywhere. Credit is the honest tape.</td></tr>
+    <tr><td><b>Crypto does not follow equities down</b></td><td>BTC <b>−0.56%</b> (intraday low <b>$55,631</b>, a new 52-week low, then a close near the highs); ETH <b>+1.09%</b></td><td>Crypto was not the source of the selling. That rules out "crypto liquidation caused the equity move" — a story that would otherwise send you looking in the wrong place.</td></tr>
+    <tr><td><b>Oil and staples bid</b></td><td>WTI <b>+1.18%</b>, XOM <b>+0.67%</b>, CVX <b>+0.91%</b>, XLP <b>+0.67%</b> (the only green sector)</td><td>Money moved to <i>cash-flow</i> names, not to <i>beta</i>. In a scramble, the relative-strength list is a map of where the money went — not of where to buy.</td></tr>
+  </table>
+  <div class="note">Combined read: <b>this was a liquidity scramble centered on one credibility story, not a verdict on the economy.</b> Energy and staples green with the Dow down only 1.93% and the Nasdaq down 5.28% is a rotation out of the AI complex, not a broad panic. That distinction decides whether you reduce size or go flat.</div>
+
+  <h2>6) The 200-Day Regime Check (percent from the 200-day)</h2>
+  <table>
+    <tr><th style="width:26%">Distance from 200-day</th><th style="width:28%">What it usually means</th><th>How to use it</th></tr>
+    <tr><td class="num"><b>Index below its 200-day</b></td><td>Regime change, not a dip</td><td>SPY closed <b>−5.9%</b> below its 200-day (689.81 vs 732.76). QQQ <b>−10.9%</b>, XLK <b>−13.0%</b>.</td></tr>
+    <tr><td class="num"><b>−20% or worse</b></td><td>Broken structure</td><td>NVDA <b>−38.3%</b>, SMH <b>−23.8%</b>, TSM <b>−21.0%</b>, GOOGL <b>−21.3%</b>, MSTR <b>−41.0%</b>, SLV <b>−39.5%</b>. These need more than one session to base.</td></tr>
+    <tr><td class="num"><b>Near or above the 200-day</b></td><td>Least crowded part of the group</td><td>AAPL <b>+13.0%</b>, XLV <b>+10.2%</b>, XLP <b>+6.4%</b>, XLE <b>+1.3%</b>, XLF <b>+1.0%</b>, AMZN <b>+0.7%</b>, AMD <b>−1.3%</b>. Relative strength after a credibility shock is not luck — it is the market not sharing the broken assumption.</td></tr>
+  </table>
+  <div class="note">Drawdown from the 52-week high tells the same story from another angle: SPX <b>−11.9%</b>, Nasdaq <b>−18.4%</b>, Dow <b>−12.1%</b>, IWM <b>−15.9%</b>, SMH <b>−40.5%</b>, AMD <b>−35.6%</b>, MU <b>−52.6%</b>. <b>Every major index is in a correction. That is a regime, not a day.</b></div>
+
+  <h2>7) 5 Rules for a Credibility-Shock Day</h2>
+  <ol class="rules">
+    <li><b>Separate price news from credibility news before you size anything.</b>A missed number has a floor. A questioned number does not — and neither do the names that depend on it.</li>
+    <li><b>Measure the spillover ratio, not the headline move.</b>Sector down 2–3x the index = contagion. Write down every name in your watchlist that shares the broken assumption, and treat them as one position.</li>
+    <li><b>Count weekly closes, and count new 52-week lows.</b>A 7-week losing streak plus 9 names at new lows means the base rate for "bounce" has changed. Wider stops, smaller size — never a bigger first position.</li>
+    <li><b>Read gold, credit and crypto before you trust the equity headline.</b>Gold making a new low says cash was needed. Credit at a new low says nobody wants risk. Crypto flat says crypto was not the cause.</li>
+    <li><b>Respect relative strength without chasing it.</b>The green names on a scramble day (energy, staples) are a map of where money went. If a name is <i>below</i> its 200-day and green only on a headline, treat it exactly like the lone-green name on any breakdown day.</li>
+  </ol>
+
+  <h2>8) The 3-Line Plan (write it before you click)</h2>
+  <div class="plan">
+    <b>Line 1 — Trigger:</b> the level that activates the idea (e.g. "reclaims and holds the prior close after 10:30")<br/>
+    <b>Line 2 — Target:</b> the next level or the measured move<br/>
+    <b>Line 3 — Invalidation:</b> where you're proven wrong and out<br/>
+    <span style="color:#6b5a2a">Example — Trigger: SPY reclaims 718.29 (Nov 20 high) · Target: 730.19 (2% above the 715.87 prior close) · Invalidation: back under 686.75 (Nov 20 low)</span>
+  </div>
+
+  <h2>9) The Pre-Market Check (5 minutes)</h2>
+  <div class="watch">
+    <b>1.</b> Is the headline about a result or about whether the result is real? &nbsp; <b>2.</b> Is the sector down more than ~2x the index? &nbsp; <b>3.</b> How many weeks has the leader been down, and how many names closed at new 52-week lows? &nbsp; <b>4.</b> Did gold, high yield and crypto confirm a scramble? &nbsp; <b>5.</b> Write trigger, target and invalidation for every name before the open — and cut size when the 200-day and the weekly streak disagree with you.
+  </div>
+
+  <div class="cta">
+    <b>Want the full system?</b> <a href="toolkit.html" style="color:#8a6a10;font-weight:700">Get the Whale Trader's Toolkit</a> — it turns this into a daily system: setup dashboard, whale flow tracker, trade journal with P&amp;L and win rate, watchlist with invalidation lines, and a risk calculator. Educational process, not signals.
+  </div>
+
+  <div class="disclaimer">
+    Educational content only — not financial advice. No performance claims or guarantees. Trading involves risk of loss. All prices and levels shown are historical public market data used as an illustration of the method; they are not recommendations. Always define your invalidation and risk a small, predetermined amount.
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pivot Playbook — read the day the index turns on something other than stocks</title>
+<meta name="description" content="Free 1-page playbook for pivot days: the exogenous-driver test, the index-volume test, the single-name-event ratio, the no-broadening test, the vol-normalization check, and the 3-line plan. Built from the December 11, 2026 session." />
+<style>
+  @page { size: letter; margin: 0.2in; }
+  :root{ --ink:#111820; --muted:#5b6b7d; --line:#d8e0e8; --accent:#8a6a10; --accentbg:#fdf6e3; --red:#9b2c2c; --redbg:#fdf0ef; --green:#1f6b46; --greenbg:#eef7f1; }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:8px 10px; color:var(--ink); background:#fff;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    font-size:7.15px; line-height:1.03; -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .page{ max-width:760px; margin:0 auto }
+  h1{ font-size:13.5px; margin:0 0 1px; letter-spacing:-.02em }
+  .kicker{ font-size:8.8px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:800 }
+  .lede{ color:var(--muted); margin:2px 0 3px; font-size:7.6px }
+  h2{ font-size:8.3px; text-transform:uppercase; letter-spacing:.08em; color:var(--accent);
+      margin:2.5px 0 1.5px; padding-bottom:1px; border-bottom:1px solid var(--line) }
+  p{ margin:2px 0 }
+  table{ width:100%; border-collapse:collapse; margin-top:2px; font-size:7.1px }
+  th,td{ border:1px solid var(--line); padding:1.4px 3px; text-align:left; vertical-align:top }
+  th{ background:#f4f7fa; font-size:7.2px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted) }
+  td.num{ text-align:right; font-variant-numeric:tabular-nums }
+  .rules{ counter-reset:r; list-style:none; padding-left:0 }
+  .rules li{ counter-increment:r; margin:0.3px 0; padding-left:14px; position:relative }
+  .rules li::before{ content:counter(r); position:absolute; left:0; top:0;
+    width:10.5px; height:10.5px; border-radius:50%; background:var(--accentbg); color:var(--accent);
+    font-weight:800; font-size:7.5px; display:flex; align-items:center; justify-content:center }
+  .plan{ background:var(--accentbg); border:1px solid #ecdcab; border-radius:8px; padding:3px 6px; margin-top:2px; font-size:7.3px }
+  .plan b{ color:var(--accent) }
+  .watch{ background:var(--redbg); border:1px solid #e9c9c5; border-radius:8px; padding:3px 6px; margin-top:2px; font-size:7.3px }
+  .watch b{ color:var(--red) }
+  .cta{ margin-top:3px; border:1px solid var(--line); border-left:3px solid var(--accent);
+        border-radius:6px; padding:3px 7px; font-size:7.8px; background:#fbfcfe }
+  .disclaimer{ margin-top:3px; color:var(--muted); font-size:6.9px; border-top:1px solid var(--line); padding-top:3px; line-height:1.22 }
+  .note{ color:var(--muted); font-size:6.95px; margin-top:1.5px; line-height:1.08 }
+  .two{ display:grid; grid-template-columns:1fr 1fr; gap:7px }
+  .card{ border:1px solid var(--line); border-radius:8px; padding:4px 7px }
+  .card .k{ font-weight:800; font-size:8px; margin-bottom:1px }
+  .card .d{ color:var(--muted); font-size:7.1px; line-height:1.12 }
+  .ok{ color:var(--green); font-weight:700 }
+  .bad{ color:var(--red); font-weight:700 }
+  @media print{ body{padding:0} }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="kicker">Pivot Playbook · 1 Page · Free</div>
+  <h1>When the Index Turns on Something Other Than Stocks</h1>
+  <div class="lede">A repeatable way to read a green session whose cause sat outside the equity market: the exogenous-driver test, the index-volume test, the single-name-event ratio, the no-broadening test, the vol-normalization check, and the 3-line plan.</div>
+
+  <h2>1) The 5-Line Tape Read (60 seconds, before any screen)</h2>
+  <table>
+    <tr><th style="width:27%">Line</th><th style="width:27%">What it tells you</th><th>How you use it</th></tr>
+    <tr><td><b>Did anything outside the market move?</b></td><td>Whether the driver is even tradeable in stocks.</td><td>Dec 11: WTI <b>−5.75%</b> to <b>$77.20</b>, a four-month low, on US–Iran de-escalation hopes. That is a macro input repricing the rate path — not a stock repricing itself.</td></tr>
+    <tr><td><b>Index volume vs 20-day average</b></td><td>Whether the green was accumulation or relief.</td><td>SPY on <b>1.03x</b>, QQQ on <b>1.00x</b>, XLK on <b>0.85x</b>, NVDA on <b>0.74x</b>. Average-to-below-average volume on a green day = <b>short-covering relief</b>, not new buyers.</td></tr>
+    <tr><td><b>Biggest name's move ÷ index move</b></td><td>Whether the index is a complex or a single event.</td><td>AVGO <b>+8.72%</b> against SPY <b>+0.25%</b> is a <b>~35x ratio</b>. That is one earnings print, not a semiconductor complex recovering.</td></tr>
+    <tr><td><b>Did the move broaden?</b></td><td>Whether the market joined in.</td><td>It did not. Dow <b>−0.31%</b>, IWM <b>−0.33%</b>, XLU <b>−2.50%</b>, XLE <b>−4.81%</b>, XLP <b>−0.70%</b>. <b>Five of the nine sectors tracked fell</b> and only four rose. The Dow was <i>down</i> on a green S&amp;P day.</td></tr>
+    <tr><td><b>Is vol back to normal?</b></td><td>Whether the stress actually left.</td><td>VIX <b>23.25, −11.36%</b> on the day — but still <b>+23.0% above its 200-day</b> and <b>+7.29% on the week</b>. A vol <i>pullback</i> is not vol <i>normalization</i>.</td></tr>
+  </table>
+  <div class="note">Worked on the Dec 11, 2026 session (public market data, fetched 23:03–23:10 PT): SPY <b>705.29 (+0.25%)</b>, QQQ <b>640.57 (+1.26%)</b>, S&amp;P 500 <b>7,066.17 (+0.28%)</b>, Nasdaq Composite <b>23,587.96 (+1.09%)</b>, Dow <b>48,993.88 (−0.31%)</b>, VIX <b>23.25 (−11.36%)</b>. Prior session: S&amp;P <b>−2.9%</b>, Dow <b>−1,600 points</b>, worst day since Nov 20.</div>
+
+  <h2>2) The Exogenous-Driver Test (where did the cause actually come from?)</h2>
+  <table>
+    <tr><th style="width:31%">Question</th><th style="width:24%">Answer on Dec 11</th><th>What it means</th></tr>
+    <tr><td>Did a non-equity input move hard enough to move the index?</td><td><span class="ok">Yes</span> — WTI <b>−5.75%</b> to <b>$77.20</b> on Iran de-escalation hopes (four-month low)</td><td>Cheaper oil is lower inflation, which is fewer rate hikes. The equity bid was a <i>rate-expectation</i> trade wearing an equity costume. It continues only while that input keeps working.</td></tr>
+    <tr><td>Was there also a single-name event driving the tape?</td><td><span class="ok">Yes</span> — AVGO <b>+8.72%</b> on <b>1.89x</b> volume (earnings); MU <b>+6.62%</b>; META <b>+5.85%</b></td><td>When one name supplies most of the index's gain, the index level tells you almost nothing about the other 500 names. Never let the headline percentage drive a position in a name that had no news.</td></tr>
+    <tr><td>Did the equity tape confirm the driver or fight it?</td><td><span class="bad">Mixed</span> — energy and defensives fell hard</td><td>XLE <b>−4.81%</b> on <b>2.15x</b> volume is the only genuine <i>distribution</i> on the board. The oil collapse was priced, and it was priced in the right place. Utilities <b>−2.50%</b> on <b>1.24x</b> is rate-sensitive selling in the wrong direction for the story.</td></tr>
+  </table>
+  <div class="note">Combined read: <b>the index was pulled up by a commodity and a print, while the market itself went nowhere.</b> The right question is not "is the market up" — it is <b>"what has to stay true for the next session to look like this one?"</b> For Dec 11 the answer was: de-escalation holds, oil stays under $80, and the Fed path stops tightening. That is a <i>conditional</i> rally, and conditional rallies get repriced the moment the condition changes.</div>
+
+  <h2>3) The Index-Volume Test (relief or accumulation?)</h2>
+  <table>
+    <tr><th style="width:27%">What the tape shows</th><th style="width:27%">Dec 11 reading</th><th>How to use it</th></tr>
+    <tr><td><b>Green index on average volume</b></td><td>SPY <b>1.03x</b>, QQQ <b>1.00x</b>, S&amp;P 500 <b>1.22x</b></td><td>Average volume is <i>no information</i>. A green day on <b>1.0x</b> means sellers were not aggressive either — it is the minimum requirement, not a signal.</td></tr>
+    <tr><td><b>Green index leaders on <i>below</i> average volume</b></td><td>NVDA <b>0.74x</b>, XLK <b>0.85x</b>, XLY <b>0.90x</b>, TSLA <b>0.89x</b></td><td><b>This is the cleanest tell of the day.</b> Prices up on shrinking volume = shorts covering, not longs adding. It is the mechanical footprint of the prior session's −2.9% being partly unwound.</td></tr>
+    <tr><td><b>Green index on real volume</b></td><td>AVGO <b>1.89x</b>, META <b>1.52x</b></td><td>Only the names with their own news carried real volume. That is the honest map of where demand actually existed today.</td></tr>
+    <tr><td><b>Red on heavy volume</b></td><td>XLE <b>2.15x</b>, XLU <b>1.24x</b>, GOOGL <b>1.21x</b></td><td>Heavy volume on a red day is where the tape is actually informing itself. XLE's <b>2.15x</b> on <b>−4.81%</b> was the single most informative print of the session.</td></tr>
+  </table>
+  <div class="note">The discipline: <b>the green names get the attention, the heavy-volume red names get the information.</b> A pivot day where the red side has the volume is a day where money was <i>reallocated</i>, not merely absent.</div>
+
+  <h2>4) The Single-Name-Event Ratio (one print is not a complex)</h2>
+  <div class="two">
+    <div class="card"><div class="k">The rule</div><div class="d">Divide the biggest single-name % move by the index % move. Above roughly <b>10x</b>, the index is that name, and the number you are about to read on a screen is a company event wearing an index costume.</div></div>
+    <div class="card"><div class="k">The Dec 11 evidence</div><div class="d">AVGO <b>+8.72%</b> ÷ SPY <b>+0.25%</b> = <b>~35x</b>. Strip AVGO out and the semiconductor complex's contribution shrinks to almost nothing: SMH <b>+3.27%</b> on only <b>1.05x</b> volume, XLK <b>+1.21%</b> on <b>0.85x</b>.</div></div>
+  </div>
+  <div class="note">Follow-through check for the <i>complex</i> (not the name): semis were still <b>−19.0% below their 200-day</b> (SMH), NVDA <b>−36.3%</b> below its 200-day and <b>−26.59% on the month</b>, touching a fresh 52-week low of <b>$123.88</b> intraday before the bounce. A one-day bounce inside a multi-month downtrend is a <b>re-rating of sentiment</b>, not a change in structure. AVGO itself is only <b>−4.4%</b> below its 200-day — the news belonged to AVGO, not to the group.</div>
+
+  <h2>5) The No-Broadening Test (a green index with a red Dow is not a green market)</h2>
+  <table>
+    <tr><th style="width:30%">Sector / index</th><th style="width:22%">Dec 11 move</th><th>What it tells you</th></tr>
+    <tr><td><b>XLE (energy)</b></td><td class="num"><b>−4.81%</b> on 2.15x</td><td>The oil-driven unwind, priced in the one sector that owns the oil. Clean, high-volume, and directional.</td></tr>
+    <tr><td><b>XLU (utilities)</b></td><td class="num"><b>−2.50%</b> on 1.24x</td><td>Bond proxies sold on a day when bonds <i>bid</i> (TLT <b>+0.28%</b>, LQD <b>+0.04%</b>). That inconsistency is the tell that the day was not coherent risk appetite.</td></tr>
+    <tr><td><b>XLP (staples), XLV (healthcare)</b></td><td class="num"><b>−0.70%</b>, <b>−0.10%</b></td><td>Defensives did not catch a bid. On a genuine risk-on day they are flat, not red — and on a green index day they falling says the index's gain was narrow.</td></tr>
+    <tr><td><b>Dow, IWM</b></td><td class="num"><b>−0.31%</b>, <b>−0.33%</b></td><td>The average stock did nothing. A green S&amp;P with a red Dow is the signature of a mega-cap-led, non-participating session.</td></tr>
+    <tr><td><b>XLB, XLC, XLK, XLY</b></td><td class="num">+0.22%, +1.32%, +1.21%, +0.80%</td><td>The only four green sectors. None of them is a beaten-down name turning around — this was a continuation day dressed up as a rebound. Nothing rotated <i>into</i> from the broken end.</td></tr>
+  </table>
+  <div class="note">Breadth on the session: <b>22 of 39 tracked names up, 17 down</b> (31 of 57 on the wider tape). Nearly a coin flip on a day the index was called "green." Breadth that is barely better than even, on an up day, is not a market that joined in.</div>
+
+  <h2>6) The Vol-Normalization Check (a vol pullback is not vol normalization)</h2>
+  <div class="two">
+    <div class="card"><div class="k">The rule</div><div class="d">After a −2.9% session, the next session's VIX drop is mostly <b>the fear premium being paid back</b>. Look at the <i>level vs the 200-day</i>, not the % change. Only when VIX trades back under its 200-day is the stress considered over.</div></div>
+    <div class="card"><div class="k">The Dec 11 evidence</div><div class="d">VIX <b>23.25, −11.36%</b> on the day — the biggest single-day drop in the pullback. But it is still <b>+23.0% above its 200-day (18.90)</b>, <b>+7.29% on the week</b> and <b>+24.33% on the month</b>. The 1-year close range is <b>13.47 – 35.89</b>; 23.25 is mid-range, not calm.</div></div>
+  </div>
+  <div class="note">The tell that vol never normalized: on a green index day, the two things that price fear — <b>HYG at 0.95x</b> and <b>crypto at 0.57x (BTC 0.57x, ETH 0.51x)</b> — were quiet and volume-light. Credit and crypto did not participate in the relief. Meanwhile the two names that carry real leverage risk kept making lows: <b>MSTR −6.48%</b> on a fresh 52-week low of <b>$60.13</b> (<b>−52.9%</b> below its 200-day) and <b>COIN −3.04%</b>.</div>
+
+  <h2>7) 5 Rules for a Pivot Day</h2>
+  <ol class="rules">
+    <li><b>Find the driver before the stocks.</b>Ask what moved outside the equity market today — oil, yields, the dollar, a war headline, a policy print. If the cause is exogenous, the equity move is a <i>derivative</i> of it, and it lasts exactly as long as the cause does.</li>
+    <li><b>Run the index-volume test before you believe the index.</b>Green index on <b>1.0x</b> is no information. Green index on <b>below-1.0x</b> leaders (NVDA 0.74x, XLK 0.85x) is short-covering. Treat it as a relief session, not a session.</li>
+    <li><b>Check the single-name-event ratio.</b>Above <b>~10x</b> (AVGO +8.72% ÷ SPY +0.25% ≈ 35x), the index is one company. Do not trade the index level, and do not buy the complex on the strength of one print.</li>
+    <li><b>Demand broadening or say nothing.</b>Dow <b>−0.31%</b>, IWM <b>−0.33%</b>, staples and healthcare red on a green index day = non-participation. A pivot day without broadening is a trade for the name that caused it — and nothing else.</li>
+    <li><b>Check vol against the 200-day, not against yesterday.</b>VIX <b>23.25</b> is still <b>+23.0% above</b> its 200-day. Calm headlines do not mean calm tape; size for the regime, not the session.</li>
+  </ol>
+
+  <h2>8) The 3-Line Plan (write it before you click)</h2>
+  <div class="plan">
+    <b>Line 1 — Trigger:</b> the level that activates the idea (e.g. "reclaims and holds the prior close after 10:30")<br/>
+    <b>Line 2 — Target:</b> the next level or the measured move<br/>
+    <b>Line 3 — Invalidation:</b> where you're proven wrong and out<br/>
+    <span style="color:#6b5a2a">Example — Trigger: SPY reclaims 711.43 (Dec 11 high) · Target: 717.57 (2% above the 703.50 prior close) · Invalidation: back under 701.79 (Dec 11 low)</span>
+  </div>
+
+  <h2>9) The Pre-Market Check (5 minutes)</h2>
+  <div class="watch">
+    <b>1.</b> What moved outside the market, and is it still moving? &nbsp; <b>2.</b> Is the index on 1.0x volume or better, and are the leaders above 1.0x? &nbsp; <b>3.</b> Biggest name ÷ index — above 10x? &nbsp; <b>4.</b> Did the Dow and small caps join, or did they fall on a green day? &nbsp; <b>5.</b> Is VIX back under its 200-day — and if not, size for that. &nbsp; <b>6.</b> Write trigger, target and invalidation for every name before the open.
+  </div>
+
+  <div class="cta">
+    <b>Want the full system?</b> <a href="toolkit.html" style="color:#8a6a10;font-weight:700">Get the Whale Trader's Toolkit</a> — it turns this into a daily system: setup dashboard, whale flow tracker, trade journal with P&amp;L and win rate, watchlist with invalidation lines, and a risk calculator. Educational process, not signals.
+  </div>
+
+  <div class="disclaimer">
+    Educational content only — not financial advice. No performance claims or guarantees. Trading involves risk of loss. All prices and levels shown are historical public market data used as an illustration of the method; they are not recommendations. Always define your invalidation and risk a small, predetermined amount.
+  </div>
+
+</div>
+</body>
+</html>

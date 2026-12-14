@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Liquidity Drain Playbook — read the day the index itself breaks down</title>
+<meta name="description" content="Free 1-page playbook for index-level breakdown days with volatility expansion: the vol-expansion test, the liquidity-drain rule, the lone-green rule, and the 3-line plan. Built from the November 19, 2026 session." />
+<style>
+  @page { size: letter; margin: 0.26in; }
+  :root{ --ink:#111820; --muted:#5b6b7d; --line:#d8e0e8; --accent:#8a6a10; --accentbg:#fdf6e3; --red:#9b2c2c; --redbg:#fdf0ef; --green:#1f6b46; --greenbg:#eef7f1; }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:8px 10px; color:var(--ink); background:#fff;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    font-size:8.3px; line-height:1.08; -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .page{ max-width:760px; margin:0 auto }
+  h1{ font-size:14.5px; margin:0 0 1px; letter-spacing:-.02em }
+  .kicker{ font-size:8.8px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:800 }
+  .lede{ color:var(--muted); margin:2px 0 3px; font-size:8.8px }
+  h2{ font-size:8.7px; text-transform:uppercase; letter-spacing:.08em; color:var(--accent);
+      margin:3px 0 2px; padding-bottom:1px; border-bottom:1px solid var(--line) }
+  p{ margin:2px 0 }
+  table{ width:100%; border-collapse:collapse; margin-top:2px; font-size:8.1px }
+  th,td{ border:1px solid var(--line); padding:1.4px 3px; text-align:left; vertical-align:top }
+  th{ background:#f4f7fa; font-size:8.2px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted) }
+  td.num{ text-align:right; font-variant-numeric:tabular-nums }
+  .rules{ counter-reset:r; list-style:none; padding-left:0 }
+  .rules li{ counter-increment:r; margin:0.4px 0; padding-left:15px; position:relative }
+  .rules li::before{ content:counter(r); position:absolute; left:0; top:0;
+    width:10.5px; height:10.5px; border-radius:50%; background:var(--accentbg); color:var(--accent);
+    font-weight:800; font-size:7.5px; display:flex; align-items:center; justify-content:center }
+  .plan{ background:var(--accentbg); border:1px solid #ecdcab; border-radius:8px; padding:4px 7px; margin-top:2px; font-size:8.3px }
+  .plan b{ color:var(--accent) }
+  .watch{ background:var(--redbg); border:1px solid #e9c9c5; border-radius:8px; padding:4px 7px; margin-top:2px; font-size:8.3px }
+  .watch b{ color:var(--red) }
+  .cta{ margin-top:3px; border:1px solid var(--line); border-left:3px solid var(--accent);
+        border-radius:6px; padding:4px 8px; font-size:8.4px; background:#fbfcfe }
+  .disclaimer{ margin-top:3px; color:var(--muted); font-size:7.4px; border-top:1px solid var(--line); padding-top:3px; line-height:1.22 }
+  .note{ color:var(--muted); font-size:7.9px; margin-top:2px; line-height:1.14 }
+  .two{ display:grid; grid-template-columns:1fr 1fr; gap:7px }
+  .card{ border:1px solid var(--line); border-radius:8px; padding:4px 7px }
+  .card .k{ font-weight:800; font-size:8.5px; margin-bottom:1px }
+  .card .d{ color:var(--muted); font-size:8.1px; line-height:1.18 }
+  .ok{ color:var(--green); font-weight:700 }
+  .bad{ color:var(--red); font-weight:700 }
+  @media print{ body{padding:0} }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="kicker">Liquidity Drain Playbook · 1 Page · Free</div>
+  <h1>When the Index Itself Breaks Down and Volatility Expands</h1>
+  <div class="lede">A repeatable way to read a market-wide risk-off session: the vol-expansion test, the liquidity-drain rule, the lone-green rule, and the 200-day regime check — plus the 3-line plan.</div>
+
+  <h2>1) The 4-Line Tape Read (60 seconds, do this before any screen)</h2>
+  <table>
+    <tr><th style="width:27%">Line</th><th style="width:25%">What it tells you</th><th>How you use it</th></tr>
+    <tr><td><b>Index % change</b></td><td>Whether the tape is repricing or one name is.</td><td>Index down more than ~1% = this is a <i>market</i> event. Manage everything, not one ticker.</td></tr>
+    <tr><td><b>VIX level AND % change</b></td><td>How much fear is being priced.</td><td>A big VIX jump is the difference between a drift and a <i>regime</i>. VIX over 25 with the index down ~2% = manage risk, not hunt.</td></tr>
+    <tr><td><b>Breadth (how many names are down)</b></td><td>Whether this is a crowd or a market.</td><td>Nearly everything down = liquidity event. A handful down = one crowd unwinding.</td></tr>
+    <tr><td><b>Index volume vs 20-day average</b></td><td>Whether sellers were forced.</td><td>Volume up + index down + VIX up = real distribution, not drift.</td></tr>
+  </table>
+  <div class="note">Worked on the Nov 19, 2026 session (public market data, fetched 23:02–23:10 PT): SPY <b>715.87 (−1.96%)</b> on <b>1.49x</b> its 20-day average volume, QQQ 645.04 <b>−2.19%</b>, IWM 264.22 <b>−2.18%</b>, VIX <b>28.44 (+15.8%)</b> — its highest close since Mar 30. Of 41 tracked large caps and sectors, <b>39 were down</b> and only <b>2 were up</b>. Dow −1,100 points; S&amp;P 500's sixth straight down day.</div>
+
+  <h2>2) The Vol-Expansion Test (2 questions, 15 seconds)</h2>
+  <table>
+    <tr><th style="width:31%">Question</th><th style="width:24%">Answer on Nov 19</th><th>What it means</th></tr>
+    <tr><td>Did VIX jump more than ~10% and close over 25?</td><td><span class="bad">Yes</span> — 24.56 → <b>28.44 (+15.8%)</b></td><td>This is a <b>regime change</b>, not noise. Volatility repriced the cost of being wrong. Sizing rules change today, even if you trade the same ticker.</td></tr>
+    <tr><td>Did the index fall more than ~1% with volume above its average?</td><td><span class="bad">Yes</span> — SPY −1.96% on <b>1.49x</b></td><td>Real distribution. The move had volume behind it. You are not fighting drift; you are in a repricing.</td></tr>
+  </table>
+  <div class="note">Both answers "yes" is the whole lesson: <b>when volatility expands and the index breaks, the correct response is smaller, not more selective.</b> A wider tape does not create better entries — it widens the distance between entry and invalidation on every name, including the good ones.</div>
+
+  <h2>3) The Liquidity-Drain Rule (why a great news day can be a bad tape)</h2>
+  <table>
+    <tr><th style="width:27%">What the tape shows</th><th style="width:27%">What it usually means</th><th>How to use it</th></tr>
+    <tr><td><b>All 11 sectors down, &gt;90% of S&amp;P names down, on a strong news headline</b></td><td>Capital was <i>pulled</i> rather than repriced</td><td>A record new issuance absorbs cash from the whole market. The outflow is mechanical — nobody had to change their mind about anything.</td></tr>
+    <tr><td><b>The new listing itself pops and everything else falls</b></td><td>Funding rotation, not sentiment</td><td>The winner's strength is not evidence the market is healthy. It is evidence where the money went.</td></tr>
+    <tr><td><b>The dragged sector is one theme, while the rest of the index also falls</b></td><td>Two shocks stacked on one session</td><td>Separate them. A theme shock and a liquidity drain on the same day will make you misread both.</td></tr>
+  </table>
+  <div class="note">Nov 19 driver (multiple same-day sources): <b>Anthropic's Nasdaq debut</b> — a record first-day raise of <b>$81B+</b>, closing <b>+17% at $97.17</b> at a <b>~$1.76T</b> valuation. Roughly <b>$1.3T</b> of S&amp;P 500 market value was erased the same session. Stacked on top: a <b>short-seller report</b> on AMD (Hunterbrook Media), which took AMD down as much as <b>13% intraday</b> and <b>−7.72%</b> to close. <b>Index −2% and every sector red on a good-news day = liquidity drain, not a vote on the economy.</b></div>
+
+  <h2>4) The Lone-Green Rule (the one green name is not a vote for the tape)</h2>
+  <div class="two">
+    <div class="card"><div class="k">The rule</div><div class="d">On a broad down day, a single green name is almost always a <b>company-specific catalyst</b>, not a signal that the market has bottomed. Never let one green ticker talk you into a green-ticker opinion.</div></div>
+    <div class="card"><div class="k">The Nov 19 evidence</div><div class="d">Of 41 tracked names only <b>INTC +1.92%</b> and <b>CVX +0.30%</b> were up. Intel's move was its own news — first external <b>18A</b> customer signed. It closed on <b>0.91x</b> average volume: the strength was not accumulation, it was a headline.</div></div>
+  </div>
+  <div class="note">The discipline that pays: when you find your one green name, ask <b>what is the catalyst, and what was the volume ratio?</b> A catalyst-driven green on low volume is a single-name story. It tells you nothing about SPY, and it is exactly the name most likely to gap against you the next session.</div>
+
+  <h2>5) The 200-Day Regime Check (percent from the 200-day)</h2>
+  <table>
+    <tr><th style="width:26%">Distance from 200-day</th><th style="width:28%">What it usually means</th><th>How to use it</th></tr>
+    <tr><td class="num"><b>Index below its 200-day</b></td><td>Regime change, not a dip</td><td>SPY closed <b>−5.4%</b> below its 200-day (715.87 vs 756.57). Index structure is weaker than the one-day change suggests.</td></tr>
+    <tr><td class="num"><b>−20% or worse</b></td><td>Broken structure</td><td>Cheap on a chart is not the same as safe. These names need more than one session to build a base.</td></tr>
+    <tr><td class="num"><b>−5% to +5%</b></td><td>Fair value</td><td>Least crowded part of the group. Where risk/reward usually is best <i>after</i> volatility settles.</td></tr>
+  </table>
+  <div class="note">Nov 19 closes vs the 200-day: SPY <b>−5.4%</b>, QQQ <b>−9.7%</b>, IWM <b>−8.4%</b>, SMH <b>−21.8%</b>, NVDA <b>−30.5%</b>, INTC <b>−44.7%</b>, LRCX <b>−33.3%</b>, GLW <b>−33.3%</b>, AMAT <b>−30.5%</b>, MU <b>−26.6%</b>, SMCI <b>−30.6%</b>, COIN <b>−34.1%</b>, MSTR <b>−30.3%</b>, SLV <b>−28.8%</b>. Almost the whole group sat far under its average. <b>"The dip" is not a level you can buy — it is a distance you have to survive.</b></div>
+
+  <h2>6) 5 Rules for a Liquidity-Drain Day</h2>
+  <ol class="rules">
+    <li><b>Run the vol-expansion test first.</b>VIX up more than ~10% and over 25, index down more than ~1% = reduce size before you pick a name. Volatility expands stops; the same dollar risk needs fewer contracts and a wider, still-predefined stop.</li>
+    <li><b>Do not treat mechanical outflows as a thesis.</b>When a record issuance drains the market, price action reflects cash movement, not opinion. Opinion returns on the next session — the outflow does not repeat.</li>
+    <li><b>Separate stacked shocks.</b>One theme broke (AMD, short-seller report) and the market broke underneath it (IPO liquidity drain). One tape, two causes, two different aftermaths.</li>
+    <li><b>Audit your one green name for a catalyst and a volume ratio.</b>Headline strength on low volume is the highest-risk green you can buy the day after a breakdown.</li>
+    <li><b>Size from the invalidation line, not from conviction.</b>On an expanded-vol day, conviction is cheap and stops are expensive. Define all three lines — trigger, target, invalidation — before entry, or stay flat.</li>
+  </ol>
+
+  <h2>7) The 3-Line Plan (write it before you click)</h2>
+  <div class="plan">
+    <b>Line 1 — Trigger:</b> the level that activates the idea (e.g. "reclaims and holds the prior close after 10:30")<br/>
+    <b>Line 2 — Target:</b> the next level or the measured move<br/>
+    <b>Line 3 — Invalidation:</b> where you're proven wrong and out<br/>
+    <span style="color:#6b5a2a">Example — Trigger: SPY reclaims 730.20 (prior close) · Target: 739.90 (Nov 19 high) · Invalidation: back under 715.65 (Nov 19 low)</span>
+  </div>
+
+  <h2>8) The Pre-Market Check (5 minutes)</h2>
+  <div class="watch">
+    <b>1.</b> Where is VIX vs 25, and how much did it move? &nbsp; <b>2.</b> Is the index below its 200-day? &nbsp; <b>3.</b> How many of your watchlist names are actually green, and what is the catalyst on each? &nbsp; <b>4.</b> Volume ratio on your one green name. &nbsp; <b>5.</b> Write trigger, target and invalidation for every name before the open — and halve the size if VIX is still expanding.
+  </div>
+
+  <div class="cta">
+    <b>Want the full system?</b> <a href="toolkit.html" style="color:#8a6a10;font-weight:700">Get the Whale Trader's Toolkit</a> — it turns this into a daily system: setup dashboard, whale flow tracker, trade journal with P&amp;L and win rate, watchlist with invalidation lines, and a risk calculator. Educational process, not signals.
+  </div>
+
+  <div class="disclaimer">
+    Educational content only — not financial advice. No performance claims or guarantees. Trading involves risk of loss. All prices and levels shown are historical public market data used as an illustration of the method; they are not recommendations. Always define your invalidation and risk a small, predetermined amount.
+  </div>
+
+</div>
+</body>
+</html>
