@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Reversal Playbook — when the market opens green and closes at the low</title>
+<meta name="description" content="Free 1-page playbook for the reversal session: the failed-open test, the close-position test, the light-volume test, the leadership-handoff test, and the 3-line plan. Built from the December 14, 2026 session." />
+<style>
+  @page { size: letter; margin: 0.2in; }
+  :root{ --ink:#111820; --muted:#5b6b7d; --line:#d8e0e8; --accent:#8a6a10; --accentbg:#fdf6e3; --red:#9b2c2c; --redbg:#fdf0ef; --green:#1f6b46; --greenbg:#eef7f1; }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:8px 10px; color:var(--ink); background:#fff;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    font-size:6.55px; line-height:1.0; -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+  .page{ max-width:760px; margin:0 auto }
+  h1{ font-size:12.6px; margin:0 0 1px; letter-spacing:-.02em }
+  .kicker{ font-size:8.2px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:800 }
+  .lede{ color:var(--muted); margin:1.5px 0 2.5px; font-size:7.1px }
+  h2{ font-size:7.9px; text-transform:uppercase; letter-spacing:.08em; color:var(--accent);
+      margin:2px 0 1.2px; padding-bottom:1px; border-bottom:1px solid var(--line) }
+  p{ margin:2px 0 }
+  table{ width:100%; border-collapse:collapse; margin-top:1.5px; font-size:6.6px }
+  th,td{ border:1px solid var(--line); padding:1.1px 2.6px; text-align:left; vertical-align:top }
+  th{ background:#f4f7fa; font-size:6.7px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted) }
+  td.num{ text-align:right; font-variant-numeric:tabular-nums }
+  .rules{ counter-reset:r; list-style:none; padding-left:0 }
+  .rules li{ counter-increment:r; margin:0.2px 0; padding-left:13px; position:relative }
+  .rules li::before{ content:counter(r); position:absolute; left:0; top:0;
+    width:9.8px; height:9.8px; border-radius:50%; background:var(--accentbg); color:var(--accent);
+    font-weight:800; font-size:7px; display:flex; align-items:center; justify-content:center }
+  .plan{ background:var(--accentbg); border:1px solid #ecdcab; border-radius:8px; padding:2.6px 5.5px; margin-top:1.5px; font-size:6.8px }
+  .plan b{ color:var(--accent) }
+  .watch{ background:var(--redbg); border:1px solid #e9c9c5; border-radius:8px; padding:2.6px 5.5px; margin-top:1.5px; font-size:6.8px }
+  .watch b{ color:var(--red) }
+  .cta{ margin-top:2.5px; border:1px solid var(--line); border-left:3px solid var(--accent);
+        border-radius:6px; padding:2.6px 6px; font-size:7.2px; background:#fbfcfe }
+  .disclaimer{ margin-top:2.5px; color:var(--muted); font-size:6.4px; border-top:1px solid var(--line); padding-top:3px; line-height:1.22 }
+  .note{ color:var(--muted); font-size:6.45px; margin-top:1.2px; line-height:1.06 }
+  .two{ display:grid; grid-template-columns:1fr 1fr; gap:7px }
+  .card{ border:1px solid var(--line); border-radius:8px; padding:4px 7px }
+  .card .k{ font-weight:800; font-size:7.4px; margin-bottom:1px }
+  .card .d{ color:var(--muted); font-size:6.6px; line-height:1.1 }
+  .ok{ color:var(--green); font-weight:700 }
+  .bad{ color:var(--red); font-weight:700 }
+  @media print{ body{padding:0} }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="kicker">Reversal Playbook · 1 Page · Free</div>
+  <h1>Green Open, Red Close — When the Whole Day Undoes Itself</h1>
+  <div class="lede">How to read the session that opens up, hands you a green P&amp;L on the screen, and then closes at the low: the failed-open test, the close-position test, the light-volume test, the leadership-handoff test, and the 3-line plan.</div>
+
+  <h2>1) The 5-Line Regime Read (60 seconds, before any screen)</h2>
+  <table>
+    <tr><th style="width:27%">Line</th><th style="width:27%">What it tells you</th><th>How you use it</th></tr>
+    <tr><td><b>Is the index above its 200-day?</b></td><td>Which regime you are trading in.</td><td>SPY <b>697.43</b> vs its 200-day <b>735.39</b> = <b>−5.2%</b>. QQQ <b>−7.9%</b>, IWM <b>−6.8%</b>, DIA <b>−4.5%</b>. The index is <i>underwater</i> and got further under today. Every green open in this regime is a counter-trend offer until the 200-day is actually reclaimed.</td></tr>
+    <tr><td><b>How much of the board is underwater?</b></td><td>Whether this is a dip or a broken tape.</td><td><b>20 of the 24 majors I track sit below their 200-day</b>; only XLV, XLP and AAPL are above. That is one fewer leader than a week ago — the defensive island is <i>shrinking</i> while the index falls.</td></tr>
+    <tr><td><b>Where did the big names close vs their 52-week lows?</b></td><td>Whether the weakness is finished or unfinished.</td><td>NVDA closed <b>123.62</b> — that <i>is</i> its 52-week low, and it is still <b>−38.2%</b> below its 200-day. The market's biggest name printed a fresh low on a day the index opened green. That is not exhaustion, that is unfinished business.</td></tr>
+    <tr><td><b>Who is actually above their 200-day?</b></td><td>Where the surviving capital sits.</td><td><b>XLV +9.6%</b>, <b>AAPL +7.6%</b>, <b>XLP +4.5%</b>. Health, staples and one mega-cap. The only names holding their trend line are the ones nobody rallies into — which is the tell.</td></tr>
+    <tr><td><b>Is vol back under its 200-day?</b></td><td>Whether stress has actually left.</td><td>VIX <b>24.61</b> against a 200-day of <b>18.92</b> = <b>+30.1%</b>, up <b>+5.85%</b> on the day. 1-year close range <b>13.47 – 35.89</b>. Vol is pricing a regime that is getting worse, not better.</td></tr>
+  </table>
+  <div class="note">Worked on the Dec 14, 2026 close (public market data, fetched 23:05–23:10 PT): SPY <b>697.43 (−1.11%)</b>, QQQ <b>631.80 (−1.37%)</b>, S&amp;P 500 <b>6,984.58 (−1.15%)</b>, Nasdaq Composite <b>23,308.75 (−1.18%)</b>, Dow <b>48,499.55 (−1.01%)</b>, VIX <b>24.61 (+5.85%)</b>. 200-day averages are computed from 251 daily closes (Yahoo <code>range=1y</code>).</div>
+
+  <h2>2) The Failed-Open Test (the green open was a trap, not a signal)</h2>
+  <table>
+    <tr><th style="width:31%">Question</th><th style="width:26%">Answer on Dec 14</th><th>What it means</th></tr>
+    <tr><td>Did the index open green?</td><td><span class="bad">Yes — and it was a real green open</span></td><td>The S&amp;P 500 traded up to <b>7,121.74</b> in the first hour. Anyone long at the open was up roughly <b>+1%</b> before the first hour was out. This is the part that hurts: the day looked <i>right</i>.</td></tr>
+    <tr><td>Where did it close?</td><td><span class="bad">At the low</span> — S&amp;P close <b>6,984.58</b> vs session low <b>6,983.69</b></td><td>Every point of the green open was given back and then some. The session high was <b>+1.9%</b> above the prior close; the close was <b>−1.2%</b> below it. That is a <b>2.1-point round trip</b> in one session.</td></tr>
+    <tr><td>How widespread was the reversal?</td><td><b>28 of the 35</b> names I tracked had a green high <i>and</i> a red close</td><td>This was not one stock failing. It was <b>the market taking the morning's money back</b> — 80% of the board. When a reversal is that broad, it is a tape event, not a stock event.</td></tr>
+    <tr><td>What closes near its low?</td><td><b>21 of 35</b> names closed within <b>5%</b> of their session low</td><td>SPY closed at <b>0.7%</b> of its range, QQQ at <b>0.3%</b>, SMH at <b>1.1%</b>, NVDA at <b>1.3%</b>. A close pinned to the low means the sellers had the book into the bell.</td></tr>
+    <tr><td>What is the minimum proof to call it a wash?</td><td><span class="bad">Not met</span></td><td>A reversal day that <i>recovers</i> needs a reclaim of the prior close on volume, with breadth positive into the close. Two closes higher and the failure is excusable. One close at the low is not.</td></tr>
+  </table>
+  <div class="note">Combined read: <b>the tape opened green and closed red at the low on broad participation.</b> The rule that survives it: <b>an open is a price, not a thesis.</b> A reversal session gives back the entire move, and it is the one session where the people who felt best at 9:35 AM were wrong by the bell.</div>
+
+  <h2>3) The Close-Position Test (the number that separates a dip from a breakdown)</h2>
+  <table>
+    <tr><th style="width:30%">Name</th><th style="width:27%">Close position in day's range</th><th>How to read it</th></tr>
+    <tr><td><b>SPY</b></td><td class="num">close <b>697.43</b><br/>low 697.33 / high 711.64<br/>closed at <b>0.7%</b> of range</td><td>The index gave back <b>99.3%</b> of its intraday range from the high. On a day the whole market opened green. That is a distribution signature, not a pullback.</td></tr>
+    <tr><td><b>QQQ</b></td><td class="num">closed at <b>0.3%</b> of range<br/>−1.37% on the day</td><td>Growth led the open and led the reversal. QQQ's high was <b>+1.5%</b> above the prior close; it closed <b>−1.4%</b> below it. The most-traded index had the most complete failure.</td></tr>
+    <tr><td><b>SMH</b> (semis)</td><td class="num">closed at <b>1.1%</b> of range<br/>−2.85% on 1.02x volume</td><td>The complex that was supposed to lead the bounce instead closed at the low on <i>average</i> volume. Yesterday's <b>UNDERWATER</b> playbook warned that a green candle in this regime is a bounce — today is the tape confirming that call.</td></tr>
+    <tr><td><b>NVDA</b></td><td class="num">close <b>123.62</b> = 52w low<br/>closed at <b>1.3%</b> of range<br/><b>0.63x</b> volume</td><td>A fresh 52-week low on <b>two-thirds of average volume</b>. Note what that is <i>not</i>: it is not a capitulation flush on huge volume. It is a drift lower with nobody stepping in. That kind of low is frequently followed by another one.</td></tr>
+    <tr><td><b>TQQQ / SOXX / XLK</b></td><td class="num">closed at <b>0.5% / 1.5% / 0.7%</b> of range</td><td>The leveraged ETF and the two chip/tech vehicles all pinned to the low. When the same three close positions repeat on the same day, it is a positioning event across the whole complex, not a single-name story.</td></tr>
+    <tr><td><b>TSLA</b></td><td class="num">+3.84%, closed at <b>62.9%</b> of range</td><td>The one name that kept its gains — and it closed in the <i>middle</i> of its range, not the top. A lone survivor that cannot hold the top of its range is a participant in the tape, not a leader of it.</td></tr>
+  </table>
+  <div class="note">The discipline: <b>where a name closes inside its own range tells you who was in control of the last hour.</b> A close at 90% of the range means buyers had the book into the bell. A close at 1% means sellers did. The reversal day is the session where this single number explains more than the day's percentage change.</div>
+
+  <h2>4) The Light-Volume Test (a reversal on light volume is a different animal)</h2>
+  <div class="two">
+    <div class="card"><div class="k">The rule</div><div class="d">A breakdown on <b>heavy</b> volume is a flush — it can exhaust sellers and mark a low. A breakdown on <b>light</b> volume is <i>not</i> a flush. It means buyers never arrived to defend anything, and the drift can continue. The "low volume = low conviction = it's over" read is backwards for the day you need it.</div></div>
+    <div class="card"><div class="k">The Dec 14 evidence</div><div class="d">SPY <b>0.84x</b> its 20-day volume, QQQ <b>0.69x</b>, NVDA <b>0.63x</b>, AMD <b>0.64x</b>, XLK <b>0.72x</b>. Meanwhile the <i>defensives</i> traded heavy: XLU <b>1.30x</b>, XLE <b>1.17x</b>, XLF <b>1.14x</b>, IWM <b>1.14x</b>. Volume did not flood out of the index — it <b>rotated</b> out of chips into defensives.</div></div>
+  </div>
+  <div class="note">Which means: <b>there was no capitulation to buy.</b> Nobody dumped in a panic; buyers simply stopped showing up, and money moved to utilities and staples. A market that rotates rather than flushes is a market <b>re-rating, not bottoming</b>. For a trader, the honest read of tonight is that the low is not confirmed — and the volume that would confirm it (a washout print on 1.5x+) has not happened yet.</div>
+
+  <h2>5) The Leadership-Handoff Test (who got the money that left the chips?)</h2>
+  <table>
+    <tr><th style="width:27%">What the tape shows</th><th style="width:27%">Dec 14 reading</th><th>How to use it</th></tr>
+    <tr><td><b>Who was green at the close?</b></td><td>Only <b>6 of 36</b> names I tracked were up</td><td>A session where <b>83% of the board is red</b> does not need a reason attached to any single name. The driver was <i>the chip complex and the AI financing story</i>: Nscale, a data-center developer backed by Nvidia, halted work on its West Virginia site while looking for financing, and that read landed on the whole AI trade.</td></tr>
+    <tr><td><b>Which sectors were up?</b></td><td><b>XLU +0.81%</b> (1.30x vol), <b>XLY +0.14%</b>, <b>XLRE −0.07%</b></td><td>Utilities were the only real green. When the bid goes to utilities on a down day, the market is pricing <i>slower growth</i>, not a reset. XLU is still <b>−4.6%</b> below its own 200-day — the defensive bid is not even working, it is just less bad.</td></tr>
+    <tr><td><b>Did credit and duration confirm?</b></td><td>10-year <b>4.859%</b> (−0.49%), TLT <b>+0.68%</b>, HYG <b>−0.03%</b></td><td>Bonds bid and credit did not break. This is a <i>rates-and-AI-capex</i> event, not a funding crisis. That distinction matters: credit stable means no forced-selling cascade, and no cheap capitulation entry either.</td></tr>
+    <tr><td><b>What happened to the hedges and the crypto?</b></td><td>GLD <b>−1.59%</b>, SLV <b>−3.99%</b>, BTC <b>−3.84%</b>, ETH <b>−1.68%</b>, SOL <b>−1.37%</b></td><td>Every supposed safe haven except the dollar fell. Gold is <b>−15.4%</b> below its 200-day and silver <b>−35.4%</b>. When the hedges don't hedge, the "buy the dip because it's safe" argument has no support behind it.</td></tr>
+    <tr><td><b>Did the banks break?</b></td><td><b>XLF −1.20%</b> on <b>1.14x</b> volume; JPM <b>−2.91%</b></td><td>Banks were one of the heaviest-volume decliners, and XLF is now <b>−1.2%</b> below its 200-day — it just <i>lost</i> its defensive status from a week ago. The defensive island is one name smaller tonight.</td></tr>
+  </table>
+  <div class="note">Net: <b>the money that left the chips went into utilities, and everything else — gold, silver, bitcoin, banks — went down with the index.</b> That is a <b>de-risking</b> tape, not a rotation between risk assets. It is the least attractive backdrop for adding index risk and the most attractive for <i>not fighting</i> the tape.</div>
+
+  <h2>6) 5 Rules for the Reversal Session</h2>
+  <ol class="rules">
+    <li><b>Never treat the open as information you paid for.</b>The S&amp;P was up nearly 1% in the first hour and closed at its low. An open tells you where overnight sellers and overnight news met — nothing about who is in control of the session. Wait for the <b>second hour</b> before you have any read at all.</li>
+    <li><b>Watch where the close lands, not what the close changed.</b>SPY closed at <b>0.7%</b> of its range and <b>21 of 35</b> names closed within 5% of their low. A close pinned to the low is the single most informative print of the session. If the close lands in the <i>top</i> quarter of the range, the reversal failed and the buyers won.</li>
+    <li><b>Do not read a light-volume drop as a washout.</b>SPY <b>0.84x</b>, NVDA <b>0.63x</b>. Low volume on a down day means <b>no capitulation</b>, not "the selling is done." The volume that marks a low has to be <i>large</i>. Until it prints, the low is unconfirmed.</li>
+    <li><b>Check whether the hedges hedged.</b>Gold <b>−1.59%</b>, silver <b>−3.99%</b>, bitcoin <b>−3.84%</b> — all down on a risk-off day. When the safe havens don't behave, there is no hedge to lean on, and a "defensive" portfolio built out of them is not defensive today.</li>
+    <li><b>Size down and wait for a reclaim, not for a reason.</b>SPY is <b>−5.2%</b> below its 200-day, 20 of 24 majors are underwater, VIX is <b>+30.1%</b> above its 200-day, and today's high was a failed open. The requirement is two closes back above the prior close <i>with</i> breadth above 50% and volume above average. Until then, half size at most, and only on names with real volume behind them.</li>
+  </ol>
+
+  <h2>7) The 3-Line Plan (write it before you click)</h2>
+  <div class="plan">
+    <b>Line 1 — Trigger:</b> the level that activates the idea (e.g. "reclaims and holds the prior close after 10:30")<br/>
+    <b>Line 2 — Target:</b> the next level or the measured move<br/>
+    <b>Line 3 — Invalidation:</b> where you're proven wrong and out<br/>
+    <span style="color:#6b5a2a">Example — Trigger: SPY reclaims 705.29 (Dec 11 close) on &gt;1.2x volume · Target: 711.64 (today's high) · Invalidation: back under 697.33 (today's low)</span>
+  </div>
+
+  <h2>8) The Pre-Market Check (5 minutes)</h2>
+  <div class="watch">
+    <b>1.</b> Is SPY above or below its 200-day (735.39) right now — and is the gap narrowing or widening? &nbsp; <b>2.</b> How many of your watchlist names are above their own 200-day? Fewer than a third means underwater regime. &nbsp; <b>3.</b> Did yesterday close pinned at the low, and was volume above or below average on the down day? &nbsp; <b>4.</b> Did gold, silver and bitcoin fall too — or is the tape only equities? &nbsp; <b>5.</b> Is VIX under its 200-day (18.92) — and if not, size for that. &nbsp; <b>6.</b> Write trigger, target and invalidation for every name before the open.
+  </div>
+
+  <div class="cta">
+    <b>Want the full system?</b> <a href="toolkit.html" style="color:#8a6a10;font-weight:700">Get the Whale Trader's Toolkit</a> — it turns this into a daily system: setup dashboard, whale flow tracker, trade journal with P&amp;L and win rate, watchlist with invalidation lines, and a risk calculator. Educational process, not signals.
+  </div>
+
+  <div class="disclaimer">
+    Educational content only — not financial advice. No performance claims or guarantees. Trading involves risk of loss. All prices and levels shown are historical public market data used as an illustration of the method; they are not recommendations. Always define your invalidation and risk a small, predetermined amount.
+  </div>
+
+</div>
+</body>
+</html>
